@@ -1,10 +1,10 @@
 # 🔴⚫ Flamengo Data 2026
 
-**Análise de dados esportivos com Python, Pandas e PostgreSQL.**
+**Análise de dados esportivos com Python, Pandas, PostgreSQL e Excel.**
 
 O Flamengo Data 2026 é um projeto de análise de dados desenvolvido com o objetivo de explorar informações cadastrais, demográficas e estatísticas do elenco do Clube de Regatas do Flamengo na temporada de 2026.
 
-A solução combina modelagem relacional, consultas SQL e análise exploratória com Python, transformando dados em indicadores que permitem compreender a composição do elenco, a produtividade dos jogadores e o desempenho ofensivo por posição.
+A solução combina modelagem relacional, consultas SQL, análise exploratória com Python e visualização de dados com Excel, transformando dados em indicadores que permitem compreender a composição do elenco, a produtividade dos jogadores e o desempenho ofensivo por posição.
 
 > Projeto desenvolvido para fins de estudo e portfólio nas áreas de Análise de Dados, Ciência de Dados e Banco de Dados.
 
@@ -12,10 +12,11 @@ A solução combina modelagem relacional, consultas SQL e análise exploratória
 
 ## 📊 Visão geral
 
-O projeto trabalha com duas frentes principais:
+O projeto trabalha com três frentes principais:
 
 - **Engenharia e organização de dados:** estruturação das informações em PostgreSQL, utilizando tabelas relacionais, chaves primárias, chaves estrangeiras e restrições de integridade.
 - **Análise de dados:** exploração das informações com Pandas, desenvolvendo rankings, indicadores estatísticos e análises comparativas.
+- **Visualização de dados:** construção de dashboards, análises individuais e tabelas dinâmicas utilizando Microsoft Excel.
 
 ## 🎯 Objetivos
 
@@ -36,6 +37,7 @@ O projeto trabalha com duas frentes principais:
 | PostgreSQL | Armazenamento relacional |
 | SQL | Consultas e análises estatísticas |
 | pgAdmin 4 | Administração do banco |
+| Excel | Análise, tabelas dinâmicas e dashboards |
 | CSV | Armazenamento e intercâmbio dos dados |
 | Git / GitHub | Versionamento e documentação |
 
@@ -62,7 +64,13 @@ flamengo-data2026/
 │
 ├── database/
 │   ├── tables.sql
-│   └── inserts.sql
+│   ├── inserts.sql
+│   └── excel/
+│       ├── Planilha.xlsx
+│       ├── dashboard.png
+│       ├── analise_individual.png
+│       ├── elenco_completo.png
+│       └── tabela_dinamica.png
 │
 ├── scripts/
 │   ├── analise_demografica.sql
@@ -80,7 +88,8 @@ flamengo-data2026/
 - `assets/`: imagens e registros visuais das análises.
 - `code/`: aplicação Python e funções desenvolvidas com Pandas.
 - `data/`: base de dados do elenco em formato CSV.
-- `database/`: scripts de criação e alimentação do banco PostgreSQL.
+- `database/`: scripts de criação e alimentação do banco PostgreSQL, além dos arquivos de análise desenvolvidos no Excel.
+- `database/excel/`: planilha, dashboard e registros visuais das análises realizadas no Excel.
 - `scripts/`: consultas SQL organizadas por categoria.
 
 ---
@@ -201,6 +210,31 @@ Atualmente, o sistema disponibiliza dez opções de análise:
 - `value_counts()`: contagem de ocorrências.
 - `DataFrame()`: estruturação de resultados.
 - `head()`: seleção dos primeiros registros.
+
+---
+
+## 📊 Análises com Excel
+
+O projeto também conta com uma etapa de análise desenvolvida no Microsoft Excel, utilizando a planilha do elenco para organizar os dados, explorar indicadores e construir visualizações.
+
+As análises incluem:
+
+- Dashboard com indicadores gerais do elenco.
+- Análise individual dos jogadores.
+- Tabela dinâmica para exploração e consolidação dos dados.
+- Visualização do elenco completo.
+
+### Planilha utilizada
+
+A planilha contém os dados do elenco utilizados nas análises e visualizações desenvolvidas no Excel.
+
+**[📗 Acessar planilha Flamengo Data 2026](https://1drv.ms/x/c/b552435bb5968cec/IQAhN5BuLxH6Ro22hDz8C0qdAXZsjEsCyNG-X8etni1_31o?e=NgrYvs)**
+
+### Dashboard desenvolvido no Excel
+
+O dashboard reúne indicadores gerais do elenco, incluindo total de gols, jogadores que marcaram, artilheiro da equipe, distribuição por nacionalidade e análise de gols por posição.
+
+![Dashboard Flamengo Data 2026 - Excel](database/excel/dashboard.png)
 
 ---
 
@@ -359,7 +393,8 @@ Este projeto está licenciado sob a licença MIT. Consulte o arquivo [LICENSE](L
 ---
 
 <p align="center">
-  Desenvolvido com Python, Pandas e PostgreSQL.
+  Desenvolvido com Python, Pandas, PostgreSQL e Excel.
   <br>
   <strong>Flamengo Data 2026</strong> 🔴⚫
 </p>
+:::
